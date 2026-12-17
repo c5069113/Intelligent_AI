@@ -1,0 +1,21 @@
+id,channel,review,vader_label,vader_compound,ml_p_positive
+1,email,The delivery arrived two days early and the packaging was excellent. Very happy!,Positive,0.84,0.688
+2,web,Absolutely terrible customer service. I waited 45 minutes on hold and nobody helped me.,Negative,-0.526,0.276
+3,app,"The product works as described. Nothing special, but it does the job.",Negative,-0.16,0.568
+4,web,I was charged twice for the same order and still have not received a refund.,Negative,-0.202,0.407
+5,email,Brilliant quality for the price. I have already recommended it to my colleagues in Manchester.,Positive,0.681,0.374
+6,app,The app keeps crashing when I try to check out. Really frustrating.,Negative,-0.493,0.315
+7,web,Sarah from the support team was fantastic and solved my problem in minutes.,Positive,0.691,0.346
+8,email,The parcel was left in the rain and the box was soaked. The item inside was damaged.,Negative,-0.44,0.382
+9,app,"Decent value, although the instructions could be clearer.",Positive,0.34,0.193
+10,web,"Not bad at all, I would buy again.",Positive,0.431,0.225
+11,email,Worst purchase I have made this year. Cheap materials and it broke after a week.,Negative,-0.784,0.192
+12,web,The new website is much easier to navigate than the old one. Great improvement!,Positive,0.88,0.518
+13,app,"Delivery was late, but the courier was polite and apologised.",Positive,0.153,0.362
+14,email,I love this! Exactly what I needed for my home office.,Positive,0.67,0.523
+15,web,Prices have gone up again and the quality has not improved. Disappointed.,Neutral,0.0,0.46
+16,app,"Ordered on Monday, arrived on Wednesday. Fine.",Positive,0.202,0.588
+17,email,The billing page shows the wrong VAT amount and support has ignored my emails.,Negative,-0.402,0.457
+18,web,Superb experience from start to finish. Five stars.,Positive,0.625,0.658
+19,app,It is okay. I expected a bit more given the reviews.,Positive,0.226,0.551
+20,email,The replacement arrived quickly and the team kept me updated throughout. Thank you!,Positive,0.42,0.404
